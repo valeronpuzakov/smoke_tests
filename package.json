@@ -1,0 +1,14 @@
+{
+  "name": "converter-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "test:site": "npx playwright test --project=chromium",
+    "test:headed": "npx playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^25.5.0"
+  }
+}
